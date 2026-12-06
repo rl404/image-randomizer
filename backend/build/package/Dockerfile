@@ -7,7 +7,7 @@ WORKDIR /image-randomizer/cmd/image-randomizer
 RUN CGO_ENABLED=0 go build -mod=vendor -ldflags="-s -w" -o image-randomizer
 
 # New stage from scratch
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 LABEL stage="image_randomizer_be_binary"
 RUN apk add --no-cache ca-certificates && adduser -D -u 10001 image-randomizer
 COPY --from=go_builder /image-randomizer/cmd/image-randomizer/image-randomizer /usr/local/bin/image-randomizer
