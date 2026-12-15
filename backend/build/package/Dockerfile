@@ -1,5 +1,5 @@
 # Golang base image
-FROM golang:1.27.4 AS go_builder
+FROM golang:1.27.5 AS go_builder
 LABEL stage="image_randomizer_be_builder"
 WORKDIR /image-randomizer
 COPY . .
