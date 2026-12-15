@@ -1,7 +1,7 @@
 services:
   image-randomizer-be-lint:
     container_name: image-randomizer-be-lint
-    image: golangci/golangci-lint:v2.15.0
+    image: golangci/golangci-lint:v2.16.0
     working_dir: /image-randomizer
     command: make lint
     environment:
