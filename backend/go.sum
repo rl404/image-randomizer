@@ -108,6 +108,8 @@ github.com/newrelic/go-agent/v3 v3.45.0 h1:6Y/NvrdVOY+UuvGDPytBDqAECuvCb2uvU6k0q
 github.com/newrelic/go-agent/v3 v3.45.0/go.mod h1:2aY3paC/QaI9wf/qz9iD0lWP5AQ7UQ9Ks35iDA40ndU=
 github.com/newrelic/go-agent/v3 v3.46.0 h1:wCGK9M6f04H5VSMi/FASHnY8+udo8NZDGQPFoDndBoc=
 github.com/newrelic/go-agent/v3 v3.46.0/go.mod h1:IJ+4fk/lr7FksD8pNeV/pJIEEALWdVOHnzuvhhpdYxc=
+github.com/newrelic/go-agent/v3 v3.47.0 h1:aRjYMy3yeo1mOurqpzW293FjyT03q7okTfQ2XRI7YOM=
+github.com/newrelic/go-agent/v3 v3.47.0/go.mod h1:HkN+Rv/Uu1qrt/yr7+yPGf7R/vANhDUQ35DALtYnyVg=
 github.com/newrelic/go-agent/v3/integrations/nrgrpc v1.4.10 h1:lT++K9HeRb6Vno2hkmC/Kd5zQ+VZYSDxbp3mJaHdfHs=
 github.com/newrelic/go-agent/v3/integrations/nrgrpc v1.4.10/go.mod h1:xNauOF8uhywl4+Jy+euoZ9+JQZYKYHSQ7NhebCnNLr0=
 github.com/newrelic/go-agent/v3/integrations/nrsecurityagent v1.1.0 h1:gqkTDYUHWUyiG+u0PJQCRh98rcHLxP/w7GtIbJDVULY=
